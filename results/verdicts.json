@@ -1,0 +1,89 @@
+{
+  "generatedAt": "2026-12-06T23:37:39.302Z",
+  "check": {
+    "centerFx": -1.6479873021779667e-17,
+    "centerFy": -5.423721367858736e-17,
+    "fzOverW": 0.6897609186218345
+  },
+  "verdicts": [
+    {
+      "supportId": "A",
+      "supportName": "支架甲 · 狭缺口环",
+      "total": 100,
+      "counts": {
+        "ring_held": 33,
+        "settled": 56,
+        "notch_escape": 0,
+        "rupture": 4,
+        "timeout": 7
+      },
+      "retentionRate": 0.89,
+      "ringRate": 0.33,
+      "settleRate": 0.56,
+      "escapeRate": 0,
+      "ruptureRate": 0.04,
+      "verdict": "可保持",
+      "conclusion": "共 100 次释放：靠环保持 33（33%）；内部低曲率区停住 56（56%）；膜破裂 4；未决 7。在给定重量/润湿角范围与扰动下，甲·窄口 能稳定把微珠保留在膜上（保持率 89%）。"
+    },
+    {
+      "supportId": "B",
+      "supportName": "支架乙 · 宽缺口环",
+      "total": 100,
+      "counts": {
+        "ring_held": 25,
+        "settled": 57,
+        "notch_escape": 10,
+        "rupture": 7,
+        "timeout": 1
+      },
+      "retentionRate": 0.82,
+      "ringRate": 0.25,
+      "settleRate": 0.57,
+      "escapeRate": 0.1,
+      "ruptureRate": 0.07,
+      "verdict": "有条件保持",
+      "conclusion": "共 100 次释放：靠环保持 25（25%）；内部低曲率区停住 57（57%）；缺口逃逸 10（10%）；膜破裂 7；未决 1。保持依赖参数与扰动方向：保持率 82%，缺口逃逸率 10%；窄参数窗口内可保持。"
+    },
+    {
+      "supportId": "C",
+      "supportName": "对照 · 完整支撑环",
+      "total": 50,
+      "counts": {
+        "ring_held": 19,
+        "settled": 28,
+        "notch_escape": 0,
+        "rupture": 2,
+        "timeout": 1
+      },
+      "retentionRate": 0.94,
+      "ringRate": 0.38,
+      "settleRate": 0.56,
+      "escapeRate": 0,
+      "ruptureRate": 0.04,
+      "verdict": "可保持",
+      "conclusion": "共 50 次释放：靠环保持 19（38%）；内部低曲率区停住 28（56%）；膜破裂 2；未决 1。在给定重量/润湿角范围与扰动下，对照·整环 能稳定把微珠保留在膜上（保持率 94%）。"
+    }
+  ],
+  "config": {
+    "WEIGHTS": [
+      0.04,
+      0.07,
+      0.11,
+      0.16,
+      0.22
+    ],
+    "THETAS": [
+      40,
+      65,
+      90,
+      115,
+      140
+    ],
+    "REPEATS": {
+      "A": 4,
+      "B": 4,
+      "C": 2
+    },
+    "MAX_TIME": 18
+  }
+}

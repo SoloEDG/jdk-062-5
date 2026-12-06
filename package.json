@@ -6,14 +6,17 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "build": "vite build"
+    "build": "vite build",
+    "sim:check": "tsc -p tsconfig.check.json",
+    "sim:batch": "tsc -p tsconfig.check.json && node .check/features/bead/cli.js"
   },
   "dependencies": {
+    "lucide-react": "^0.577.0",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "lucide-react": "^0.577.0"
+    "react-dom": "^19.2.0"
   },
   "devDependencies": {
+    "@types/node": "^22.20.7",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "typescript": "~5.9.3",

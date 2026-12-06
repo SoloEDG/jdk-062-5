@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+<rect width="820" height="300" fill="#0f1b30"/>
+<text x="24" y="34" fill="#e6eefc" font-size="20" font-weight="700">两个缺口支架（与完整环对照）的保持判定</text>
+<text x="30" y="108" fill="#e6eefc" font-size="16" font-weight="700">支架甲 · 狭缺口环</text>
+<rect x="250" y="90" width="480" height="26" rx="6" fill="#16264a"/>
+<rect x="250.0" y="90" width="158.4" height="26" fill="#2f9e6e"/>
+<rect x="408.4" y="90" width="268.8" height="26" fill="#3b82c4"/>
+<rect x="677.2" y="90" width="19.2" height="26" fill="#9b5de5"/>
+<rect x="696.4" y="90" width="33.6" height="26" fill="#94a3b8"/>
+<text x="744" y="109" fill="#7be0a8" font-size="16" font-weight="700">可保持 89%</text>
+<text x="30" y="170" fill="#e6eefc" font-size="16" font-weight="700">支架乙 · 宽缺口环</text>
+<rect x="250" y="152" width="480" height="26" rx="6" fill="#16264a"/>
+<rect x="250.0" y="152" width="120.0" height="26" fill="#2f9e6e"/>
+<rect x="370.0" y="152" width="273.6" height="26" fill="#3b82c4"/>
+<rect x="643.6" y="152" width="48.0" height="26" fill="#e0533d"/>
+<rect x="691.6" y="152" width="33.6" height="26" fill="#9b5de5"/>
+<rect x="725.2" y="152" width="4.8" height="26" fill="#94a3b8"/>
+<text x="744" y="171" fill="#ffd166" font-size="16" font-weight="700">有条件保持 82%</text>
+<text x="30" y="232" fill="#e6eefc" font-size="16" font-weight="700">对照·完整环</text>
+<rect x="250" y="214" width="480" height="26" rx="6" fill="#16264a"/>
+<rect x="250.0" y="214" width="182.4" height="26" fill="#2f9e6e"/>
+<rect x="432.4" y="214" width="268.8" height="26" fill="#3b82c4"/>
+<rect x="701.2" y="214" width="19.2" height="26" fill="#9b5de5"/>
+<rect x="720.4" y="214" width="9.6" height="26" fill="#94a3b8"/>
+<text x="744" y="233" fill="#7be0a8" font-size="16" font-weight="700">可保持 94%</text>
+<text x="30" y="276" fill="#8fa6c8" font-size="13">堆叠条自左至右：靠环保持 / 内部停住 / 缺口逃逸 / 破裂 / 超时；百分比为保持率（靠环+内部停住）。</text>
+</svg>

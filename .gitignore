@@ -1,6 +1,7 @@
 node_modules/
 dist/
 .DS_Store
+.check/
 
 # PINRU annotation baseline
 node_modules/
